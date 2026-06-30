@@ -1,0 +1,1065 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A. Arockia William | Cyberpunk Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#050505;
+color:#fff;
+overflow-x:hidden;
+}
+
+/* Background */
+
+body::before{
+content:"";
+position:fixed;
+width:100%;
+height:100%;
+background:
+radial-gradient(circle at top,#ff00ff22,transparent 40%),
+radial-gradient(circle at bottom,#7a00ff22,transparent 40%);
+z-index:-2;
+}
+
+/* Navigation */
+
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:20px 10%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.4);
+backdrop-filter:blur(15px);
+z-index:1000;
+}
+
+.logo{
+font-size:38px;
+font-weight:bold;
+color:#ff00ff;
+text-shadow:0 0 15px #ff00ff;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+transition:.3s;
+font-weight:500;
+}
+
+nav ul li a:hover{
+color:#ff00ff;
+text-shadow:0 0 10px #ff00ff;
+}
+
+/* Hero */
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero-content{
+max-width:1000px;
+}
+
+.profile{
+width: 300px;
+height:300px;
+border-radius:50%;
+border:5px solid #ff00ff;
+box-shadow:0 0 40px #ff00ff;
+object-fit:cover;
+margin-bottom:30px;
+}
+
+.hero h1{
+font-size:80px;
+color:#fff;
+text-shadow:
+0 0 15px #ff00ff,
+0 0 30px #7a00ff;
+}
+
+.hero h2{
+margin-top:10px;
+font-size:50px;
+color:#ff66cc;
+}
+
+.hero p{
+margin-top:20px;
+font-size:30px;
+line-height:1.8;
+color:#ddd;
+}
+
+.btn{
+display:inline-block;
+margin-top:35px;
+padding:15px 35px;
+background:#ff00ff;
+border-radius:40px;
+color:white;
+text-decoration:none;
+font-weight:bold;
+transition:.4s;
+box-shadow:0 0 20px #ff00ff;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+background:#7a00ff;
+box-shadow:0 0 30px #7a00ff;
+}
+
+/* Sections */
+
+section{
+padding:100px 10%;
+}
+
+.title{
+text-align:center;
+font-size:70px;
+margin-bottom:50px;
+color:#ff00ff;
+text-shadow:0 0 15px #ff00ff;
+}
+
+.card{
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(15px);
+border:1px solid rgba(255,255,255,.15);
+padding:55px;
+border-radius:20px;
+transition:.4s;
+box-shadow:0 0 20px rgba(255,0,255,.2);
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 35px #ff00ff;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+/* Footer */
+
+footer{
+text-align:center;
+padding:30px;
+background:#111;
+color:#bbb;
+}
+
+@media(max-width:1068px){
+
+.hero h1{
+font-size:100px;
+}
+
+.hero h2{
+font-size:100px;
+}
+
+.profile{
+width:170px;
+height:170px;
+}
+
+nav{
+flex-direction:column;
+gap:10px;
+}
+
+}
+
+</style>
+
+<script>
+const text=[
+"AI & Data Science Student",
+"Python Developer",
+"Full Stack Intern",
+"Mobile App Developer",
+"Athlete"
+];
+
+let i=0;
+
+setInterval(()=>{
+document.getElementById("typing").innerHTML=text[i];
+i=(i+1)%text.length;
+},2000);
+</script>
+</head>
+
+<body>
+
+<nav>
+
+
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-content">
+
+
+
+<h1>A. Arockia William</h1>
+
+
+<h2 id="typing"></h2>
+
+<p>
+
+Artificial Intelligence & Data Science Student<br>
+
+Python Developer | Full Stack Intern | Athlete
+
+</p>
+
+<img src="portfolio.1.png" class="profile">
+
+<a href="#about" class="btn">
+
+Explore Portfolio
+
+</a>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">About Me</h2>
+
+<div class="card">
+
+<p>
+
+I am a passionate Final Year Artificial Intelligence and Data Science student at Sardar Raja College of Engineering. I enjoy developing modern websites, exploring AI technologies, and building real-world software solutions. I have internship experience in Full Stack Web Development and Mobile App Development, and I continuously improve my technical and problem-solving skills.
+
+</p>
+
+</div>
+
+</section>
+
+<script>
+
+const text="AI & Data Science Student";
+
+let i=0;
+
+function typing(){
+
+if(i<text.length){
+
+document.getElementById("typing").innerHTML+=text.charAt(i);
+
+i++;
+
+setTimeout(typing,100);
+
+}
+
+}
+
+typing();
+
+</script>
+<!-- ================= EDUCATION ================= -->
+
+<section id="education">
+
+<h2 class="title">Education</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>B.Tech Artificial Intelligence & Data Science</h3>
+
+<p><b>College:</b> Sardar Raja College of Engineering</p>
+
+<p><b>Current Year:</b> Final Year</p>
+
+<p><b>CGPA:</b> 8.0</p>
+
+<p><b>Expected Graduation:</b> 2027</p>
+
+</div>
+
+<div class="card">
+
+<h3>Higher Secondary</h3>
+
+<p><b>School:</b> St. Joseph Girls Higher Secondary School</p>
+
+<p><b>12th Percentage:</b> 70%</p>
+
+<p><b>10th:</b> Pass</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= SKILLS ================= -->
+
+<section id="skills">
+
+<h2 class="title">Technical Skills</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>Programming</h3>
+
+<p>Python</p>
+
+<progress value="90" max="100"></progress>
+
+<p>HTML</p>
+
+<progress value="95" max="100"></progress>
+
+<p>CSS</p>
+
+<progress value="90" max="100"></progress>
+
+<p>JavaScript</p>
+
+<progress value="85" max="100"></progress>
+
+</div>
+
+<div class="card">
+
+<h3>Tools</h3>
+
+<ul>
+
+<li>Visual Studio Code</li>
+
+<li>Jupyter Lab</li>
+
+<li>Anaconda Navigator</li>
+
+<li>Microsoft Power BI</li>
+
+<li>MS Office</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>Cloud</h3>
+
+<ul>
+
+<li>AWS</li>
+
+<li>Microsoft Azure</li>
+
+<li>Microsoft Cloud</li>
+
+<li>Agile Methodology</li>
+
+<li>DevOps CI</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= PROJECT ================= -->
+
+<section id="projects">
+
+<h2 class="title">Projects</h2>
+
+<div class="card">
+
+<h3>Interactive Form Validation</h3>
+
+<p>
+
+Designed a responsive web application using HTML, CSS and JavaScript with real-time validation and user-friendly interface.
+
+</p>
+
+<br>
+
+<a class="btn"
+href="https://github.com/arulantr-alt/Interactive-Form-Validation"
+target="_blank">
+
+View GitHub
+
+</a>
+
+</div>
+
+</section>
+
+<!-- ================= INTERNSHIP ================= -->
+
+<section id="internships">
+
+<h2 class="title">Internships</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>ICONIX Software Solution</h3>
+
+<h4>Full Stack Web Development Intern</h4>
+
+<p>
+
+Duration : July 2025 (15 Days)
+
+</p>
+
+<p>
+
+Worked on Front-End and Back-End Development, UI Design, Database Management and Full Stack Development Lifecycle.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Vetri IT Systems Pvt. Ltd.</h3>
+
+<h4>Mobile App Development Intern</h4>
+
+<p>
+
+Duration : December 2025 (15 Days)
+
+</p>
+
+<p>
+
+Developed responsive applications using HTML, CSS, JavaScript and modern web technologies.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<style>
+
+progress{
+
+width:100%;
+
+height:12px;
+
+margin-bottom:20px;
+
+accent-color:#ff00ff;
+
+}
+
+.card ul{
+
+padding-left:20px;
+
+line-height:2;
+
+}
+
+</style><!-- ================= CERTIFICATES ================= -->
+
+<section id="certificates">
+
+<h2 class="title">Certificates</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="image 1.png" class="certificate">
+<h3>State Level Sports & Games</h3>
+<p>School</p>
+<p>2022</p>
+</div>
+
+<div class="card">
+<img src="WhatsApp Image 2026-06-23 at 3.34.19 PM(1).png" class="certificate">
+<h3>Internship Training Certificate</h3>
+<p>ICONIX Software Solution</p>
+<p>2025</p>
+</div>
+
+<div class="card">
+<img src="WhatsApp Image 2026-06-23 at 3.34.19 PM(2).png" class="certificate">
+<h3>Internship Completion</h3>
+<p>Vetri IT Systems Pvt Ltd</p>
+<p>2025</p>
+</div>
+
+<div class="card">
+<img src="WhatsApp Image 2026-06-23 at 3.34.19 PM.png" class="certificate">
+<h3>Anna University Sports Board</h3>
+<p>Mepco Schlenk Engineering College</p>
+<p>2025</p>
+</div>
+
+<div class="card">
+<img src="WhatsApp Image 2026-06-23 at 3.34.20 PM.png" class="certificate">
+<h3>Certificate of Merit</h3>
+<p>College</p>
+<p>2026</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= ACHIEVEMENTS ================= -->
+
+<section id="achievements">
+
+<h2 class="title">Achievements</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Running Competition</h3>
+<p>Participated in college sports competitions.</p>
+</div>
+
+<div class="card">
+<h3>Sports Certificates</h3>
+<p>Won multiple certificates in athletics.</p>
+</div>
+
+<div class="card">
+<h3>College Activities</h3>
+<p>Active athlete and event participant.</p>
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact">
+
+<h2 class="title">Contact Me</h2>
+
+<div class="card">
+
+<form>
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea placeholder="Your Message"></textarea>
+
+<button class="btn">Send Message</button>
+
+</form>
+
+<br>
+
+<p><b>Email :</b> arulantr@gmail.com</p>
+
+<p><b>Phone :</b> 6382584918</p>
+
+<p><b>Location :</b> Andinadaroor</p>
+
+<p>
+
+<b>GitHub :</b>
+
+<a href="https://github.com/arulantr-alt"
+target="_blank">
+
+github.com/arulantr-alt
+
+</a>
+
+</p>
+
+</div>
+
+</section>
+
+<style>
+
+.certificate{
+
+width:100%;
+
+height:220px;
+
+object-fit:cover;
+
+border-radius:15px;
+
+margin-bottom:15px;
+
+border:2px solid #ff00ff;
+
+box-shadow:0 0 15px #ff00ff;
+
+}
+
+input,textarea{
+
+width:100%;
+
+padding:15px;
+
+margin:10px 0;
+
+background:#111;
+
+border:2px solid #ff00ff;
+
+border-radius:10px;
+
+color:white;
+
+outline:none;
+
+}
+
+textarea{
+
+height:150px;
+
+resize:none;
+
+}
+
+form button{
+
+border:none;
+
+cursor:pointer;
+
+}
+
+</style>
+
+<!-- ================= PARTICLES ================= -->
+
+<script>
+
+for(let i=0;i<80;i++){
+
+const p=document.createElement("div");
+
+p.style.position="fixed";
+
+p.style.width="3px";
+
+p.style.height="3px";
+
+p.style.background="#ff00ff";
+
+p.style.borderRadius="50%";
+
+p.style.left=Math.random()*100+"vw";
+
+p.style.top=Math.random()*100+"vh";
+
+p.style.opacity=Math.random();
+
+p.style.boxShadow="0 0 15px #ff00ff";
+
+p.style.animation="float "+(5+Math.random()*8)+"s linear infinite";
+
+document.body.appendChild(p);
+
+}
+
+</script>
+
+<style>
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+100%{
+
+transform:translateY(-120vh);
+
+}
+
+}
+
+</style><!-- ================= LOADING SCREEN ================= -->
+
+<div id="loader">
+    <h1>Loading Portfolio...</h1>
+</div>
+
+<style>
+
+#loader{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:#000;
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:99999;
+transition:1s;
+}
+
+#loader h1{
+font-size:40px;
+color:#ff00ff;
+text-shadow:0 0 25px #ff00ff;
+animation:pulse 1s infinite;
+}
+
+@keyframes pulse{
+
+0%{opacity:.4;}
+
+50%{opacity:1;}
+
+100%{opacity:.4;}
+
+}
+
+</style>
+
+<script>
+
+window.onload=function(){
+
+setTimeout(function(){
+
+document.getElementById("loader").style.opacity="0";
+
+setTimeout(function(){
+
+document.getElementById("loader").style.display="none";
+
+},1000);
+
+},1800);
+
+}
+
+</script>
+
+<!-- ================= BACK TO TOP ================= -->
+
+<button id="topBtn">▲</button>
+
+<style>
+
+#topBtn{
+
+position:fixed;
+
+right:30px;
+
+bottom:30px;
+
+width:55px;
+
+height:55px;
+
+border:none;
+
+border-radius:50%;
+
+background:#ff00ff;
+
+color:white;
+
+font-size:22px;
+
+cursor:pointer;
+
+display:none;
+
+box-shadow:0 0 20px #ff00ff;
+
+transition:.3s;
+
+z-index:999;
+
+}
+
+#topBtn:hover{
+
+transform:scale(1.15);
+
+background:#7a00ff;
+
+}
+
+</style>
+
+<script>
+
+const topBtn=document.getElementById("topBtn");
+
+window.onscroll=function(){
+
+if(document.documentElement.scrollTop>300){
+
+topBtn.style.display="block";
+
+}else{
+
+topBtn.style.display="none";
+
+}
+
+}
+
+topBtn.onclick=function(){
+
+window.scrollTo({
+
+top:0,
+
+behavior:"smooth"
+
+});
+
+}
+
+</script>
+
+<!-- ================= SCROLL REVEAL ================= -->
+
+<style>
+
+.hidden{
+
+opacity:0;
+
+transform:translateY(70px);
+
+transition:1s;
+
+}
+
+.show{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+</style>
+
+<script>
+
+const sections=document.querySelectorAll("section");
+
+const observer=new IntersectionObserver(entries=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.classList.add("show");
+
+}
+
+});
+
+});
+
+sections.forEach(sec=>{
+
+sec.classList.add("hidden");
+
+observer.observe(sec);
+
+});
+
+</script>
+
+<!-- ================= CUSTOM CURSOR ================= -->
+
+<div id="cursor"></div>
+
+<style>
+
+#cursor{
+
+position:fixed;
+
+width:22px;
+
+height:22px;
+
+border:2px solid #ff00ff;
+
+border-radius:50%;
+
+pointer-events:none;
+
+transform:translate(-50%,-50%);
+
+box-shadow:0 0 20px #ff00ff;
+
+transition:.05s;
+
+z-index:999999;
+
+}
+
+body{
+
+cursor:none;
+
+}
+
+</style>
+
+<script>
+
+const cursor=document.getElementById("cursor");
+
+document.addEventListener("mousemove",e=>{
+
+cursor.style.left=e.clientX+"px";
+
+cursor.style.top=e.clientY+"px";
+
+});
+
+</script>
+
+<!-- ================= NEON FOOTER ================= -->
+
+<footer>
+
+<h2>A. Arockia William</h2>
+
+<p>
+
+Artificial Intelligence & Data Science Student
+
+</p>
+
+<p>
+
+© 2026 All Rights Reserved
+
+</p>
+
+</footer>
+
+<style>
+
+footer{
+
+padding:60px;
+
+text-align:center;
+
+background:#080808;
+
+border-top:2px solid #ff00ff;
+
+box-shadow:0 0 30px #ff00ff;
+
+}
+
+footer h2{
+
+color:#ff00ff;
+
+font-size:35px;
+
+text-shadow:0 0 25px #ff00ff;
+
+}
+
+footer p{
+
+margin-top:10px;
+
+color:#ddd;
+
+}
+
+</style>
+
+<!-- ================= END ================= -->
+
+</body>
+</html>
+
+```
+
+
